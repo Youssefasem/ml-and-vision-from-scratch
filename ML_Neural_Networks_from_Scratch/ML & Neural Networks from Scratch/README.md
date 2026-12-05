@@ -4,7 +4,7 @@ A collection of foundational machine learning algorithms and multi-layer neural 
 
 ---
 
-## Repository Structure
+## Module Contents
 
 | File | Algorithm / Model | Optimization & Key Concepts | Dataset / Task |
 | :--- | :--- | :--- | :--- |
