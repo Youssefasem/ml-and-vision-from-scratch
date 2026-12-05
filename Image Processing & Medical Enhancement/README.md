@@ -24,7 +24,7 @@ A collection of spatial-domain, frequency-domain (2D FFT), and convolutional ima
 
 ---
 
-## Repository Structure
+## Module Contents
 
 | File | Description | Key Techniques | Input Image |
 | :--- | :--- | :--- | :--- |
